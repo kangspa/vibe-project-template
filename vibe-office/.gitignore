@@ -1,0 +1,17 @@
+# Received files and final deliverables (often confidential)
+inbox/
+out/
+
+# Python and Node environments
+.venv/
+__pycache__/
+node_modules/
+
+# Office lock and temp files
+~$*
+*.tmp
+
+# Local secrets and personal settings
+.env
+.env.*
+.claude/settings.local.json

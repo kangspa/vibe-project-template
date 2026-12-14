@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx hyperframes preview:*)",
+      "Bash(npx hyperframes render:*)",
+      "Bash(ffprobe:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "mcp__voicestudio__check_health",
+      "mcp__voicestudio__list_voices",
+      "mcp__voicestudio__list_languages",
+      "mcp__voicestudio__generate_speech",
+      "mcp__voicestudio__transcribe"
+    ]
+  }
+}

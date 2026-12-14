@@ -1,0 +1,14 @@
+# Rendered output
+out/
+
+# Node (HyperFrames projects)
+node_modules/
+
+# Large raw media: uncomment if you keep footage out of git
+# assets/footage/
+
+# Local secrets and personal settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json

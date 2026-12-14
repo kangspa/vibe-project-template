@@ -1,0 +1,8 @@
+# Keep `rev` in sync with the ruff version in uv.lock, or local and commit-time results can differ.
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.7
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format

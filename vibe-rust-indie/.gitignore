@@ -1,0 +1,11 @@
+# Rust
+/target
+
+# Local secrets and personal settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Code map output (if Graphify is used instead of codebase-memory-mcp)
+graphify-out/
